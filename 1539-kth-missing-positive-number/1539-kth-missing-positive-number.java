@@ -1,16 +1,16 @@
 class Solution {
     public int findKthPositive(int[] arr, int k) {
-        int idx=0;
-        int num=1;
-        ArrayList<Integer> missing=new ArrayList<>();
-        while(missing.size()<k){
-            if(idx<arr.length && arr[idx]==num){
-                idx++;
+        int start=0;
+        int end=arr.length-1;
+        while(start<=end){
+            int mid=start+(end-start)/2;
+            int missingcount=arr[mid]-(mid+1);
+            if(missingcount<k){
+                start=mid+1;
             }else{
-                missing.add(num);
+                end=mid-1;
             }
-            num++;
         }
-        return missing.get(k-1);
+        return start + k;
     }
 }
