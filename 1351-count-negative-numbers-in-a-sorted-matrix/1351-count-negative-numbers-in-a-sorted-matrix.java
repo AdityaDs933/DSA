@@ -1,13 +1,17 @@
 class Solution {
     public int countNegatives(int[][] grid) {
         int count=0;
-        for(int i=0;i<grid.length;i++){
-            for(int j=0;j<grid[i].length;j++){
-                if(grid[i][j]<0){
-                    count++;
-                }else{
-                    continue;
-                }
+        int m=grid.length;
+        int n=grid[0].length;
+
+        int left=n-1;
+        int down=0;
+        while(left>=0 && down<m){
+            if(grid[down][left]<0){
+                count=count+(m-down);
+                left--;
+            }else{
+                down++;
             }
         }
         return count;
