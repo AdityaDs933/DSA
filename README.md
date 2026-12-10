@@ -56,6 +56,7 @@ strugling to solve DSA question
 | [0852-peak-index-in-a-mountain-array](https://github.com/AdityaDs933/DSA/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0867-transpose-matrix](https://github.com/AdityaDs933/DSA/tree/master/0867-transpose-matrix) |
 | [0885-spiral-matrix-iii](https://github.com/AdityaDs933/DSA/tree/master/0885-spiral-matrix-iii) |
+| [0888-fair-candy-swap](https://github.com/AdityaDs933/DSA/tree/master/0888-fair-candy-swap) |
 | [0989-add-to-array-form-of-integer](https://github.com/AdityaDs933/DSA/tree/master/0989-add-to-array-form-of-integer) |
 | [1095-find-in-mountain-array](https://github.com/AdityaDs933/DSA/tree/master/1095-find-in-mountain-array) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/AdityaDs933/DSA/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
@@ -92,6 +93,7 @@ strugling to solve DSA question
 | [0217-contains-duplicate](https://github.com/AdityaDs933/DSA/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/AdityaDs933/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/AdityaDs933/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0888-fair-candy-swap](https://github.com/AdityaDs933/DSA/tree/master/0888-fair-candy-swap) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/AdityaDs933/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1512-number-of-good-pairs](https://github.com/AdityaDs933/DSA/tree/master/1512-number-of-good-pairs) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/AdityaDs933/DSA/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
@@ -145,6 +147,7 @@ strugling to solve DSA question
 | [0217-contains-duplicate](https://github.com/AdityaDs933/DSA/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/AdityaDs933/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/AdityaDs933/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0888-fair-candy-swap](https://github.com/AdityaDs933/DSA/tree/master/0888-fair-candy-swap) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/AdityaDs933/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/AdityaDs933/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Two Pointers
@@ -176,6 +179,7 @@ strugling to solve DSA question
 | [0441-arranging-coins](https://github.com/AdityaDs933/DSA/tree/master/0441-arranging-coins) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/AdityaDs933/DSA/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/AdityaDs933/DSA/tree/master/0852-peak-index-in-a-mountain-array) |
+| [0888-fair-candy-swap](https://github.com/AdityaDs933/DSA/tree/master/0888-fair-candy-swap) |
 | [1095-find-in-mountain-array](https://github.com/AdityaDs933/DSA/tree/master/1095-find-in-mountain-array) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/AdityaDs933/DSA/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1539-kth-missing-positive-number](https://github.com/AdityaDs933/DSA/tree/master/1539-kth-missing-positive-number) |
