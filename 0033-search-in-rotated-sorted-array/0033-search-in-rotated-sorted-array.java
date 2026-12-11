@@ -19,22 +19,20 @@ class Solution {
                 return mid;
             }else if(arr[mid]<target){
                 l=mid+1;
-            
-            }
-            else{
+            }else{
                 high=mid-1;
             }
         }
         l=peak;
-        int h=arr.length-1;
-        while(l<=h){
-            int mid=l+(h-l)/2;
+        high=arr.length-1;
+        while(l<=high){
+            int mid=l+(high-l)/2;
             if(arr[mid]==target){
                 return mid;
             }else if(arr[mid]<target){
                 l=mid+1;
-            }  else{
-                h=mid-1;
+            }else{
+                high=mid-1;
             }
         }
         return -1;
