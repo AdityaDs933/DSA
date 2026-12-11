@@ -39,6 +39,7 @@ strugling to solve DSA question
 | [0066-plus-one](https://github.com/AdityaDs933/DSA/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/AdityaDs933/DSA/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/AdityaDs933/DSA/tree/master/0075-sort-colors) |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/AdityaDs933/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/AdityaDs933/DSA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0162-find-peak-element](https://github.com/AdityaDs933/DSA/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AdityaDs933/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
@@ -176,6 +177,7 @@ strugling to solve DSA question
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/AdityaDs933/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/AdityaDs933/DSA/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/AdityaDs933/DSA/tree/master/0069-sqrtx) |
+| [0081-search-in-rotated-sorted-array-ii](https://github.com/AdityaDs933/DSA/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/AdityaDs933/DSA/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AdityaDs933/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0278-first-bad-version](https://github.com/AdityaDs933/DSA/tree/master/0278-first-bad-version) |
