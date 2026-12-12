@@ -51,6 +51,7 @@ strugling to solve DSA question
 | [0349-intersection-of-two-arrays](https://github.com/AdityaDs933/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/AdityaDs933/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0410-split-array-largest-sum](https://github.com/AdityaDs933/DSA/tree/master/0410-split-array-largest-sum) |
+| [0436-find-right-interval](https://github.com/AdityaDs933/DSA/tree/master/0436-find-right-interval) |
 | [0485-max-consecutive-ones](https://github.com/AdityaDs933/DSA/tree/master/0485-max-consecutive-ones) |
 | [0540-single-element-in-a-sorted-array](https://github.com/AdityaDs933/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0566-reshape-the-matrix](https://github.com/AdityaDs933/DSA/tree/master/0566-reshape-the-matrix) |
@@ -154,6 +155,7 @@ strugling to solve DSA question
 | [0217-contains-duplicate](https://github.com/AdityaDs933/DSA/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/AdityaDs933/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/AdityaDs933/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0436-find-right-interval](https://github.com/AdityaDs933/DSA/tree/master/0436-find-right-interval) |
 | [0888-fair-candy-swap](https://github.com/AdityaDs933/DSA/tree/master/0888-fair-candy-swap) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/AdityaDs933/DSA/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/AdityaDs933/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -188,6 +190,7 @@ strugling to solve DSA question
 | [0367-valid-perfect-square](https://github.com/AdityaDs933/DSA/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/AdityaDs933/DSA/tree/master/0374-guess-number-higher-or-lower) |
 | [0410-split-array-largest-sum](https://github.com/AdityaDs933/DSA/tree/master/0410-split-array-largest-sum) |
+| [0436-find-right-interval](https://github.com/AdityaDs933/DSA/tree/master/0436-find-right-interval) |
 | [0441-arranging-coins](https://github.com/AdityaDs933/DSA/tree/master/0441-arranging-coins) |
 | [0540-single-element-in-a-sorted-array](https://github.com/AdityaDs933/DSA/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/AdityaDs933/DSA/tree/master/0704-binary-search) |
