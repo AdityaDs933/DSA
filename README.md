@@ -23,6 +23,7 @@ strugling to solve DSA question
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/AdityaDs933/DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1304-find-n-unique-integers-sum-up-to-zero](https://github.com/AdityaDs933/DSA/tree/master/1304-find-n-unique-integers-sum-up-to-zero) |
 | [1512-number-of-good-pairs](https://github.com/AdityaDs933/DSA/tree/master/1512-number-of-good-pairs) |
+| [1802-maximum-value-at-a-given-index-in-a-bounded-array](https://github.com/AdityaDs933/DSA/tree/master/1802-maximum-value-at-a-given-index-in-a-bounded-array) |
 | [2427-number-of-common-factors](https://github.com/AdityaDs933/DSA/tree/master/2427-number-of-common-factors) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/AdityaDs933/DSA/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Array
@@ -206,6 +207,7 @@ strugling to solve DSA question
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/AdityaDs933/DSA/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1539-kth-missing-positive-number](https://github.com/AdityaDs933/DSA/tree/master/1539-kth-missing-positive-number) |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/AdityaDs933/DSA/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
+| [1802-maximum-value-at-a-given-index-in-a-bounded-array](https://github.com/AdityaDs933/DSA/tree/master/1802-maximum-value-at-a-given-index-in-a-bounded-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/AdityaDs933/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Divide and Conquer
 |  |
@@ -292,6 +294,7 @@ strugling to solve DSA question
 | [0055-jump-game](https://github.com/AdityaDs933/DSA/tree/master/0055-jump-game) |
 | [0410-split-array-largest-sum](https://github.com/AdityaDs933/DSA/tree/master/0410-split-array-largest-sum) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/AdityaDs933/DSA/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
+| [1802-maximum-value-at-a-given-index-in-a-bounded-array](https://github.com/AdityaDs933/DSA/tree/master/1802-maximum-value-at-a-given-index-in-a-bounded-array) |
 ## Quicksort
 |  |
 | ------- |
