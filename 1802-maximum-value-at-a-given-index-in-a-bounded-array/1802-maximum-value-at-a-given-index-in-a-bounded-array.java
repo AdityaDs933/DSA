@@ -4,7 +4,6 @@ class Solution {
         int high=maxSum-n+1;
         while(low<high){
             int mid=low+(high-low+1)/2;
-
             long leftSum=sideSum(mid,index);
             long rightSum=sideSum(mid,n-index-1);
             long totalSum=leftSum+mid+rightSum;
@@ -13,7 +12,6 @@ class Solution {
             }else{
                 high=mid-1;
             }
-            
         }
         return low;
     }
@@ -23,6 +21,7 @@ class Solution {
         long last=target-count;
         long apSum=count*(first+last)/2;
         long extraOnes=length-count;
-        return apSum + extraOnes;
+        return apSum+extraOnes;
+
     }
 }
