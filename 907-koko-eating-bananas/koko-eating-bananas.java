@@ -7,25 +7,21 @@ class Solution {
                 high=pile;
             }
         }
-        int ans=high;
-        while(low<=high){
+        while(low<high){
             int mid=low+(high-low)/2;
-            long total_hours=0;
+            int total_hours=0;
             for(int pile:piles){
                 total_hours=total_hours+pile/mid;
-                if(pile % mid!=0){
+                if(pile%mid!=0){
                     total_hours++;
                 }
             }
             if(total_hours<=h){
-                ans=mid;
-                high=mid-1;
-
+                high=mid;
             }else{
                 low=mid+1;
             }
-
         }
-        return ans;
+        return low;
     }
 }
