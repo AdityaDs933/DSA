@@ -9,7 +9,7 @@ class Solution {
         }
         while(low<high){
             int mid=low+(high-low)/2;
-            int total_hours=0;
+            long total_hours=0;
             for(int pile:piles){
                 total_hours=total_hours+pile/mid;
                 if(pile%mid!=0){
