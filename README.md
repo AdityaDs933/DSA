@@ -87,6 +87,7 @@ strugling to solve DSA question
 | [1732-find-the-highest-altitude](https://github.com/AdityaDs933/DSA/tree/master/1732-find-the-highest-altitude) |
 | [1773-count-items-matching-a-rule](https://github.com/AdityaDs933/DSA/tree/master/1773-count-items-matching-a-rule) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/AdityaDs933/DSA/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [1818-minimum-absolute-sum-difference](https://github.com/AdityaDs933/DSA/tree/master/1818-minimum-absolute-sum-difference) |
 | [1854-maximum-population-year](https://github.com/AdityaDs933/DSA/tree/master/1854-maximum-population-year) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/AdityaDs933/DSA/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
 | [1920-build-array-from-permutation](https://github.com/AdityaDs933/DSA/tree/master/1920-build-array-from-permutation) |
@@ -163,6 +164,7 @@ strugling to solve DSA question
 | [1346-check-if-n-and-its-double-exist](https://github.com/AdityaDs933/DSA/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/AdityaDs933/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/AdityaDs933/DSA/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
+| [1818-minimum-absolute-sum-difference](https://github.com/AdityaDs933/DSA/tree/master/1818-minimum-absolute-sum-difference) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/AdityaDs933/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Two Pointers
 |  |
@@ -208,6 +210,7 @@ strugling to solve DSA question
 | [1539-kth-missing-positive-number](https://github.com/AdityaDs933/DSA/tree/master/1539-kth-missing-positive-number) |
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/AdityaDs933/DSA/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
 | [1802-maximum-value-at-a-given-index-in-a-bounded-array](https://github.com/AdityaDs933/DSA/tree/master/1802-maximum-value-at-a-given-index-in-a-bounded-array) |
+| [1818-minimum-absolute-sum-difference](https://github.com/AdityaDs933/DSA/tree/master/1818-minimum-absolute-sum-difference) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/AdityaDs933/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Divide and Conquer
 |  |
@@ -318,4 +321,8 @@ strugling to solve DSA question
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/AdityaDs933/DSA/tree/master/0069-sqrtx) |
+## Ordered Set
+|  |
+| ------- |
+| [1818-minimum-absolute-sum-difference](https://github.com/AdityaDs933/DSA/tree/master/1818-minimum-absolute-sum-difference) |
 <!---LeetCode Topics End-->
